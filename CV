@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Ton Nom] – CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f0f2f5;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #4a90e2, #357ABD);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      font-size: 1rem;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem 0;
+      z-index: 10;
+    }
+    nav a {
+      text-decoration: none;
+      color: #357ABD;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #4a90e2; }
+    section {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+    section:hover { transform: translateY(-3px); }
+    h2 {
+      color: #357ABD;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #357ABD;
+      padding-bottom: 0.3rem;
+    }
+    ul { padding-left: 1.5rem; }
+    .download-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1.2rem;
+      background: #4a90e2;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s, transform 0.2s;
+    }
+    .download-btn:hover {
+      background: #357ABD;
+      transform: translateY(-2px);
+    }
+    .links a {
+      display: inline-block;
+      margin-right: 1rem;
+      margin-top: 0.5rem;
+      color: #4a90e2;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    .links a:hover { color: #357ABD; text-decoration: underline; }
+    @media(max-width:600px){
+      header h1 { font-size: 1.8rem; }
+      section { margin: 1rem; padding: 1.5rem; }
+      nav { gap: 1rem; flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>[Ton Nom]</h1>
+  <p>Marketing & Communication | Curieux, adaptable et motivé</p>
+</header>
+
+<nav>
+  <a href="#profil">Profil</a>
+  <a href="#experiences">Expériences</a>
+  <a href="#competences">Compétences</a>
+  <a href="#cv">CV</a>
+  <a href="#liens">Liens</a>
+</nav>
+
+<section id="profil">
+  <h2>Profil</h2>
+  <p>Diplômé d’Audencia Bachelor – Kedge Business School, j’ai acquis plusieurs expériences en marketing, communication et gestion de projets, en France et à l’international. Curieux, adaptable et motivé, je recherche une opportunité où je pourrai apporter mes compétences et continuer à évoluer.</p>
+</section>
+
+<section id="experiences">
+  <h2>Expériences clés</h2>
+  <ul>
+    <li>Upfluence (2023-2024) – Marketing & Influence</li>
+    <li>Pytheas Capital Advisors (2023) – Chef de projets Marketing & Communication</li>
+    <li>YFood (Munich, 2022) – Junior Influencer Marketing Manager (marché FR)</li>
+    <li>SFR (2025) – Conseiller commercial fibre</li>
+    <li>Compagnie Pétrolière de l’Ouest (Total) – Création intranet & gestion de projet</li>
+  </ul>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <ul>
+    <li>Marketing & communication digitale</li>
+    <li>Influence & réseaux sociaux</li>
+    <li>Gestion de projets et relation partenaires</li>
+    <li>Vente & relation client</li>
+    <li>Anglais courant, notions d’allemand</li>
+  </ul>
+</section>
+
+<section id="cv">
+  <h2>Téléchargement</h2>
+  <a href="[Lien vers ton CV PDF]" class="download-btn" target="_blank">📄 Télécharger mon CV</a>
+</section>
+
+<section id="liens">
+  <h2>Liens utiles</h2>
+  <div class="links">
+    <a href="[Lien LinkedIn]" target="_blank">🔗 LinkedIn</a>
+    <a href="[Lien portfolio ou autres]" target="_blank">📷 Portfolio</a>
+  </div>
+</section>
+
+</body>
+</html>
